@@ -1,0 +1,5 @@
+Application	Target	Primer	Sequence (5′–3′)	Reference
+16S rRNA amplicon sequencing	16S rRNA V4	515F (Parada)	GTGYCAGCMGCCGCGGTAA	Parada et al.
+16S rRNA amplicon sequencing	16S rRNA V4	806R (Apprill)	GGACTACNVGGGTWTCTAAT	Apprill et al.
+Isolate identification	Nearly full-length 16S rRNA	27F	AGAGTTTGATCMTGGCTCAG	This study
+Isolate identification	Nearly full-length 16S rRNA	1492R	ACGGYTACCTTGTTACGACTT	This study

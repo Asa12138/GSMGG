@@ -1,0 +1,140 @@
+Type	Sub_type	Pathway	KO	Gene	Young_median	Old_median
+Carbon cycle	Aerobic C fixation	Aerobic C fixation	K00855	prkB	7041546.37001784	194258903.577237
+Carbon cycle	Aerobic C fixation	Aerobic C fixation	K01602	rbcS	4508682.42998512	152352869.240543
+Carbon cycle	Aerobic CH4 oxidation	Aerobic CH4 oxidation	K10944	pmoA	0.0	2952059.03609193
+Carbon cycle	Aerobic CH4 oxidation	Aerobic CH4 oxidation	K10945	pmoB	0.0	1698520.04749126
+Carbon cycle	Aerobic CH4 oxidation	Aerobic CH4 oxidation	K10946	pmoC	0.0	0.0
+Carbon cycle	Aerobic CH4 oxidation	Aerobic CH4 oxidation	K16158	mmoY	3149340.22160339	98372801.2692235
+Carbon cycle	Aerobic CH4 oxidation	Aerobic CH4 oxidation	K16161	mmoC	871195.480482405	25413943.4976855
+Carbon cycle	Aerobic respiration	Aerobic respiration	K02258	cox11	1389346.76155523	42695588.7727767
+Carbon cycle	Aerobic respiration	Aerobic respiration	K02274	coxA	46774536.3332929	1496645940.65344
+Carbon cycle	Aerobic respiration	Aerobic respiration	K02275	coxB	12076827.9374602	348644068.868677
+Carbon cycle	Aerobic respiration	Aerobic respiration	K02276	coxC	21673809.4802617	509302051.742859
+Carbon cycle	Aerobic respiration	Aerobic respiration	K02277	coxD	1499004.46403701	6205339.76612153
+Carbon cycle	Anaerobic C fixation	Anaerobic C fixation	K00174	korA	21199090.0250719	523124645.154911
+Carbon cycle	Anaerobic C fixation	Anaerobic C fixation	K00175	korB	22683751.7034477	670640804.984662
+Carbon cycle	Anaerobic C fixation	Anaerobic C fixation	K00197	cdhE	5624263.09128321	241813751.198097
+Carbon cycle	Anaerobic C fixation	Anaerobic C fixation	K00244	frdA	20705966.7010975	505963325.140557
+Carbon cycle	Anaerobic C fixation	Anaerobic C fixation	K01644	citE	18681721.7187026	636051058.840977
+Carbon cycle	Anaerobic C fixation	Anaerobic C fixation	K15230	aclA	1826032.94994837	115278089.686497
+Carbon cycle	Anaerobic C fixation	Anaerobic C fixation	K15231	aclB	87711.4543961182	3533925.91538049
+Carbon cycle	CO oxidation	CO oxidation	K03518	coxS	50324636.1311556	1672050756.09653
+Carbon cycle	CO oxidation	CO oxidation	K03519	coxM	17416354.1427238	568510072.229459
+Carbon cycle	CO oxidation	CO oxidation	K03520	coxL	21257169.7237707	1050637256.70433
+Carbon cycle	Fermentation	Fermentation	K00016	LDH	1555102.36779363	52250845.540245
+Carbon cycle	Methanogenesis	Methanogenesis	K00200	fwdA	556593.898309107	27928890.788165
+Carbon cycle	Methanogenesis	Methanogenesis	K00201	fwdB	0.0	0.0
+Carbon cycle	Methanogenesis	Methanogenesis	K00202	fwdC	0.0	0.0
+Carbon cycle	Methanogenesis	Methanogenesis	K00203	fwdD	91666.2354351633	5460208.5676178
+Carbon cycle	Methanogenesis	Methanogenesis	K01499	mch	121888.933336607	2827140.73230439
+Carbon cycle	Methanogenesis	Methanogenesis	K03388	hdrA2	5431691.13756998	45100752.0458926
+Iron cycle	Ferric reduction	Ferric reduction	K03738	aor	2254898.43330076	29829009.3283819
+Iron cycle	Ferric reduction	Ferric reduction	K04755	fdx	17390632.2299426	468228290.208118
+Iron cycle	Ferric reduction	Ferric reduction	K05337	fer	16856629.0486936	511520343.612669
+Iron cycle	Ferric reduction	Ferric reduction	K05524	fdxA	23067409.237544	698883446.186352
+Iron cycle	Ferric transport	Ferric transport	K03711	fur	29499777.1270901	668708964.445093
+Iron cycle	Ferric transport	Ferric transport	K04758	feoA	6760590.82974938	171450549.023199
+Iron cycle	Ferric transport	Ferric transport	K04759	feoB	7246775.10504584	145448152.266017
+Iron cycle	Ferric transport	Ferric transport	K09825	perR	3252463.12713431	125578609.605256
+Iron cycle	Ferric transport	Ferric transport	K09826	irr	1204350.26638663	60000885.7549813
+Iron cycle	Ferric transport	Ferric transport	K13283	fieF	0.0	6422930.88497699
+Iron cycle	Ferric transport	Ferric transport	K22297	furA	10680543.9079038	185240904.238258
+Iron cycle	Ferrous oxidation	Ferrous oxidation	K21567	fnr	8274694.29622215	252682807.520901
+Iron cycle	Ferrous oxidation	Ferrous oxidation	K22362	amoF	0.0	0.0
+Nitrogen cycle	ANRA	ANRA1	K00360	nasB	27434.2578403563	0.0
+Nitrogen cycle	ANRA	ANRA1	K00367	narB	2848451.12664072	77455842.1312488
+Nitrogen cycle	ANRA	ANRA1	K00372	nasA	7312126.6173474	132051529.553086
+Nitrogen cycle	ANRA	ANRA1	K10534	NR		
+Nitrogen cycle	ANRA	ANRA2	K00361	nasB		
+Nitrogen cycle	ANRA	ANRA2	K00366	nirA	30069159.2348027	741887681.670377
+Nitrogen cycle	ANRA	ANRA2	K17877	NIT-6		
+Nitrogen cycle	ANRA	ANRA2	K26138	nasE		
+Nitrogen cycle	ANRA	ANRA2	K26139	nasD		
+Nitrogen cycle	Ammonification	Ammonification	K00260	gudB	39067.861700184	1779598.07705663
+Nitrogen cycle	Ammonification	Ammonification	K00261	GLUD1_2	15186361.5355201	350471713.882234
+Nitrogen cycle	Ammonification	Ammonification	K00262	gdhA	10509254.7973495	279396898.09789
+Nitrogen cycle	Ammonification	Ammonification	K01427	URE	11677391.6352674	245776488.636315
+Nitrogen cycle	Ammonification	Ammonification	K01428	ureC	28990431.4123067	693846232.278055
+Nitrogen cycle	Ammonification	Ammonification	K01429	ureB	12651806.2441598	291124293.26352
+Nitrogen cycle	Ammonification	Ammonification	K01430	ureA	13778557.4363878	350042097.878335
+Nitrogen cycle	Ammonification	Ammonification	K14048	ureAB	17214641.7109565	503887393.449919
+Nitrogen cycle	Ammonification	Ammonification	K15371	GDH2	2570291.50887718	62246377.6708429
+Nitrogen cycle	Ammonification	Ammonification2	K00459	ncd2	16145527.2480653	519010322.016709
+Nitrogen cycle	Ammonification	Ammonification2	K19823	NAO		
+Nitrogen cycle	Ammonium transporter	Ammonium transporter	K03320	amt	35988815.4975223	714202153.601781
+Nitrogen cycle	Amnio Acid transporter	Amnio Acid transporter	K02049	ABC.SN.A	62165493.3032488	2066053543.84737
+Nitrogen cycle	Amnio Acid transporter	Amnio Acid transporter	K02050	ABC.SN.P	39227408.6765931	1273881292.1871
+Nitrogen cycle	Amnio Acid transporter	Amnio Acid transporter	K02051	ABC.SN.S	33544992.6371871	1029552776.51597
+Nitrogen cycle	Anammox	Anammox0	K00368	nirK	11260225.6864944	345493217.422956
+Nitrogen cycle	Anammox	Anammox0	K15864	nirS	0.0	0.0
+Nitrogen cycle	Anammox	Anammox1	K20932	hzsA		
+Nitrogen cycle	Anammox	Anammox1	K20933	hzsB		
+Nitrogen cycle	Anammox	Anammox1	K20934	hzsC		
+Nitrogen cycle	Anammox	Anammox2	K20935	hdh		
+Nitrogen cycle	DNRA	DNRA1	K00370	narG	5767028.12654477	54998971.7952863
+Nitrogen cycle	DNRA	DNRA1	K00371	narH	5677651.25582268	28867294.4702505
+Nitrogen cycle	DNRA	DNRA1	K00374	narI	4407500.58340494	29034876.8330649
+Nitrogen cycle	DNRA	DNRA1	K02567	napA	355614.165992444	1776573.58856033
+Nitrogen cycle	DNRA	DNRA1	K02568	napB	81369.7762431807	7115931.46212945
+Nitrogen cycle	DNRA	DNRA2	K00362	nirB	15375587.8406138	625519238.032174
+Nitrogen cycle	DNRA	DNRA2	K00363	nirD	6119246.97776871	91265536.4968726
+Nitrogen cycle	DNRA	DNRA2	K03385	nrfA	411146.79992394	0.0
+Nitrogen cycle	DNRA	DNRA2	K15876	nirH	219059.398828173	0.0
+Nitrogen cycle	Denitrification	Denitrification1	K00370	narG	5767028.12654477	54998971.7952863
+Nitrogen cycle	Denitrification	Denitrification1	K00371	narH	5677651.25582268	28867294.4702505
+Nitrogen cycle	Denitrification	Denitrification1	K00374	narI	4407500.58340494	29034876.8330649
+Nitrogen cycle	Denitrification	Denitrification1	K02567	napA	355614.165992444	1776573.58856033
+Nitrogen cycle	Denitrification	Denitrification1	K02568	napB	81369.7762431807	7115931.46212945
+Nitrogen cycle	Denitrification	Denitrification2	K00368	nirK	11260225.6864944	345493217.422956
+Nitrogen cycle	Denitrification	Denitrification2	K15864	nirS	0.0	0.0
+Nitrogen cycle	Denitrification	Denitrification3	K02305	norC	160964.456032568	63481.8284714654
+Nitrogen cycle	Denitrification	Denitrification3	K04561	norB	2703463.28771627	20243042.0278437
+Nitrogen cycle	Denitrification	Denitrification4	K00376	nosZ	175844.028449532	0.0
+Nitrogen cycle	Nitrate transporter	Nitrate transporter	K02575	NRT	16226317.8286901	213094711.910025
+Nitrogen cycle	Nitrate transporter	Nitrate transporter	K15576	nrtA	5354838.12779014	95268410.9046302
+Nitrogen cycle	Nitrate transporter	Nitrate transporter	K15577	nrtB	3803290.2162238	62332168.0346579
+Nitrogen cycle	Nitrate transporter	Nitrate transporter	K15578	nrtC	4213922.19218855	64844935.9824519
+Nitrogen cycle	Nitrate transporter	Nitrate transporter	K15579	nrtD	1901645.1081119	13240591.0327758
+Nitrogen cycle	Nitrification	Nitrification1	K10944	amoA	0.0	2952059.03609193
+Nitrogen cycle	Nitrification	Nitrification1	K10945	amoB	0.0	1698520.04749126
+Nitrogen cycle	Nitrification	Nitrification1	K10946	amoC	0.0	0.0
+Nitrogen cycle	Nitrification	Nitrification2	K10535	hao	2073872.75020042	42740448.5515557
+Nitrogen cycle	Nitrification	Nitrification3	K00370	narG	5767028.12654477	54998971.7952863
+Nitrogen cycle	Nitrification	Nitrification3	K00371	narH	5677651.25582268	28867294.4702505
+Nitrogen cycle	Nitrogen assimilation	Nitrogen assimilation	K00265	gltB	22263555.5820628	748825767.578177
+Nitrogen cycle	Nitrogen assimilation	Nitrogen assimilation	K00284	GLU	22263555.5820628	775672022.976802
+Nitrogen cycle	Nitrogen assimilation	Nitrogen assimilation	K01915	glnA	74522892.8310883	2030570442.03318
+Nitrogen cycle	Nitrogen fixation	Nitrogen fixation	K00531	anfG	0.0	0.0
+Nitrogen cycle	Nitrogen fixation	Nitrogen fixation	K02586	nifD	1945085.46617733	0.0
+Nitrogen cycle	Nitrogen fixation	Nitrogen fixation	K02588	nifH	3169112.26675179	37580.4616677137
+Nitrogen cycle	Nitrogen fixation	Nitrogen fixation	K02591	nifK	1200248.78051559	0.0
+Nitrogen cycle	Nitrogen fixation	Nitrogen fixation	K22896	vnfD		
+Nitrogen cycle	Nitrogen fixation	Nitrogen fixation	K22897	vnfK		
+Nitrogen cycle	Nitrogen fixation	Nitrogen fixation	K22898	vnfG		
+Nitrogen cycle	Nitrogen fixation	Nitrogen fixation	K22899	vnfH		
+Phosphorus cycle	Acid phosphatase	Acid phosphatase	K09474	phoN	782351.165183377	22756691.7328664
+Phosphorus cycle	Acid phosphatase	Acid phosphatase	K14379	ACP5	21335.4903063367	0.0
+Phosphorus cycle	Acid phosphatase	Acid phosphatase	K22390	ACP7	1754229.08792236	38241453.9671814
+Phosphorus cycle	Alkaline phosphatase	Alkaline phosphatase	K01077	phoA	2661123.01051456	64039169.7162152
+Phosphorus cycle	Alkaline phosphatase	Alkaline phosphatase	K01113	phoD	3659021.0180261	111831242.650416
+Phosphorus cycle	Oxidative phosphorylation	Oxidative phosphorylation	K00937	ppk1	20153313.086824	431903480.099931
+Phosphorus cycle	Phytase	Phytase	K01083	phytase	207722.71631826	0.0
+Phosphorus cycle	Polyphatase	Polyphatase	K01507	ppa	23901371.3229422	573822605.730821
+Phosphorus cycle	Polyphatase	Polyphatase	K01515	nudF	15614629.8337188	327001280.321166
+Phosphorus cycle	Polyphatase	Polyphatase	K01520	dut	19058191.594256	408423934.118446
+Phosphorus cycle	Polyphatase	Polyphatase	K06019	ppaX	0.0	0.0
+Phosphorus cycle	Polyphatase	Polyphatase	K07043	upp	12188893.3336607	215897294.938246
+Phosphorus cycle	Substrate phosphorylation	Substrate phosphorylation	K08483	ptsI	9419515.01072262	62798378.7641099
+Sulfur cycle	Assimilatory sulfate reduction	Assimilatory sulfate reduction	K00860	cysC	16172703.5771919	369865881.756336
+Sulfur cycle	Assimilatory sulfate reduction	Assimilatory sulfate reduction	K00956	cysN	18283340.0004911	431988424.055369
+Sulfur cycle	Assimilatory sulfate reduction	Assimilatory sulfate reduction	K00957	cysD	30480703.8568305	805523441.513054
+Sulfur cycle	Dissmilatory sulfate reduction	Dissmilatory sulfate reduction	K00394	aprA	17016.4457831058	0.0
+Sulfur cycle	Dissmilatory sulfate reduction	Dissmilatory sulfate reduction	K00395	aprB	854077.917463172	40875160.0401458
+Sulfur cycle	Sulfide oxidation	Sulfide oxidation	K17218	sqr	17191445.0616392	204776212.282011
+Sulfur cycle	Sulfide reduction	Sulfide reduction	K00380	cysJ	2415365.58749203	92198756.1059078
+Sulfur cycle	Sulfide reduction	Sulfide reduction	K00381	cysI	8076684.20169472	305956135.429459
+Sulfur cycle	Sulfide reduction	Sulfide reduction	K00392	sir	19976283.7387159	496878979.65322
+Sulfur cycle	Sulfur mineralization	Sulfur mineralization	K00456	CDO1	0.0	0.0
+Sulfur cycle	Sulfur mineralization	Sulfur mineralization	K01011	TST	26815565.3340536	754954834.167405
+Sulfur cycle	Sulfur oxidation	Sulfur oxidation	K17226	soxY	4205118.7838713	149034819.280302
+Sulfur cycle	Sulfur oxidation	Sulfur oxidation	K17227	soxZ	2848160.86118823	117034414.62617
